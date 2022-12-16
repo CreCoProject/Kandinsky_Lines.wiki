@@ -25,14 +25,54 @@ http://dada.compart-bremen.de/
 https://www.artsy.net/gene/early-computer-art
 
 ## Vertical in Art
-
+https://www.grandecogroup.com/de/company/our-brands/vertical-art
+https://www.pinterest.de/hipster197811/vertical-paintings/
+https://www.etsy.com/market/vertical_art
+https://joratrend.de/vertical-art/
+https://www.amazon.com/Vertical-Art/s?k=Vertical+Art
  
-Horizontal in Art
-Kandinsky Point to Line to Surface
-Rectangles
-Triangles
-Circels
-Lines in Art
+## Horizontal in Art
+https://www.etsy.com/market/horizontal_art
+https://society6.com/prints/horizontal
+https://fineartamerica.com/art/horizontal
+https://www.getty.edu/education/for_teachers/building_lessons/elements.html
+https://artuk.org/discover/stories/horizontal-or-vertical
+
+## Kandinsky Point to Line to Surface
+https://www.wassilykandinsky.net/book-117.php
+https://www.amazon.de/Point-Line-Plane-Wassily-Kandinsky/dp/1614275467
+https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
+https://archive.org/download/pointlinetoplane00kand/pointlinetoplane00kand.pdf
+https://www.youtube.com/watch?v=gyf2t0h65VE
+
+## Rectangles
+https://en.wikipedia.org/wiki/Rectangle
+https://www.mathlearningcenter.org/sites/default/files/pdfs/stories/brpk-3nov-4whatisarectangle.pdf
+https://www.mashupmath.com/blog/is-a-square-a-rectangle
+https://www.storyofmathematics.com/area-of-rectangle/
+https://www.youtube.com/watch?v=rIBRCV3luTk
+
+## Triangles
+https://en.wikipedia.org/wiki/Triangle
+https://www.theschoolrun.com/what-are-equilateral-scalene-isosceles-and-right-angled-triangles
+https://mathworld.wolfram.com/EquilateralTriangle.html
+https://www.youtube.com/watch?v=DdAwGinauoI
+https://www.youtube.com/watch?v=oQeK4LyKLHw
+
+## Circels
+https://en.wikipedia.org/wiki/Circle
+https://www.storyofmathematics.com/circle/
+https://www.basic-mathematics.com/what-is-a-circle.html
+https://virtualnerd.com/middle-math/geometry-measurement/circle-circumference-area/circle-definition
+https://www.youtube.com/watch?v=cC0fZ_lkFpQ
+
+## Lines in Art
+https://artincontext.org/line-in-art/
+https://yourartpath.com/types-of-line-in-art-meaning
+https://thevirtualinstructor.com/line.html
+https://www.artyfactory.com/art_appreciation/visual-elements/line.html
+https://www.pinterest.de/pin/509329039111771025/
+
 Lines in Math
 Motion in Art
 Direction in Art
